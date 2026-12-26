@@ -10,10 +10,10 @@ On your own computer, the way the main README says. Without installing anything,
 node KIT/os-one/trial.mjs <this folder> 4502 <a project that has vite, react and @vitejs/plugin-react>
 ```
 
-It builds a copy in `/tmp` and opens it on http://127.0.0.1:4502/. Do the same with a copy of `main` on port 4501, so the two can stand side by side:
+It builds a copy in `/tmp` and opens it on http://127.0.0.1:4502/. Do the same with the earlier look, commit `2861859`, on port 4501, so the two can stand side by side:
 
 ```
-git worktree add ../os-one-main main
+git worktree add ../os-one-main 2861859
 node KIT/os-one/trial.mjs ../os-one-main 4501 <the same project>
 ```
 
