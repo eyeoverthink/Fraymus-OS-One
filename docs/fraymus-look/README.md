@@ -1,6 +1,6 @@
 # Fraymus OS One in the look of Fraymus City, step by step
 
-Every Fraymus project is getting the look of Fraymus City. This page grows by one part for each step, with pictures and a plain explanation. Every step is its own commit on the branch `duet/fraymus-look`. `main` stays as it is until its owner says so.
+Every Fraymus project is getting the look of Fraymus City. This page grows by one part for each step, with pictures and a plain explanation. Every step is its own commit on the branch `duet/fraymus-look`. `main` stays as it is until its owner says so. How to do it all again: [RECIPE.md](RECIPE.md).
 
 **What changes and what doesn't.** Only how the studio looks. The look is a sheet that lies over `client/src/styles.css`, which is unchanged. No workspace, no route, no engine and no text is edited.
 
