@@ -40,3 +40,16 @@ What I saw, and what the look has to solve:
 - **Code, logs and screens stay dark boards by day too,** with cream words, so Light can be read on every tab.
 - **Canvas** lost its own purple and is a board with paper pinned on it.
 - On the left and right sides, parts used to be squeezed when the window was low. Now the side scrolls instead.
+
+## Step 4. Seal, Brain, Screw, the dialogs and the phone
+
+![Seal, Brain and Screw: before, by day, by night](pictures/4-seal-brain-screw.jpg)
+
+![Export by day, VM by night, Settings by day](pictures/4-dialogs.jpg)
+
+![On a phone: Code, CRUD, Seal, Emoji Coder, Brain, Screw and Export](pictures/4-phone.jpg)
+
+- **Brain and Seal** write some colors on the parts themselves, so the sheet finds those colors and swaps them. A new color written that way needs one more line in `os-look.css`.
+- **Screw** is a broadcast desk with an amber frame around the screen. What the engine draws inside it is unchanged.
+- **Dialogs** are boards held up in front of the street.
+- **On a phone** the tabs slide in one row, every button is at least 40 px high, and no tab is wider than the phone.
