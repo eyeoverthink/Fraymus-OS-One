@@ -1,0 +1,20 @@
+# Fraymus OS One in the look of Fraymus City, step by step
+
+Every Fraymus project is getting the look of Fraymus City. This page grows by one part for each step, with pictures and a plain explanation. Every step is its own commit on the branch `duet/fraymus-look`. `main` stays as it is until its owner says so.
+
+**What changes and what doesn't.** Only how the studio looks. The look is a sheet that lies over `client/src/styles.css`, which is unchanged. No workspace, no route, no engine and no text is edited.
+
+**How the pictures are made.** The studio runs from this repo on a cloud computer: its own server and its own page, with small stand-ins for the packages that only mail, zips and Mongo need. Nothing outside that computer is reached. The project in the pictures is the studio's own Portfolio template.
+
+## Step 1. The studio before
+
+![Nine of the sixteen tabs before: Code, CRUD, Canvas, Seal, Brain, Emoji Coder, Dispatch, WASM and Screw](pictures/1-before.jpg)
+
+![Canvas, Brain and Screw before, with Light picked in Settings](pictures/1-before-light.jpg)
+
+What I saw, and what the look has to solve:
+
+- **Good bones.** The handbook's color names are used nearly everywhere, so most of the look can go in by pointing those names at the city's colors.
+- **Small words.** Most helper text is 10 or 11 px, and some is 9. The city keeps to 13 px or more.
+- **Light doesn't reach every tab.** With Light picked, the code boards, Canvas and Screw stay dark while their words turn dark too, so they can't be read. On the Brain, 151 labels are too pale.
+- **Sixteen tabs look alike.** Only the green mark on the tab says where you are.
