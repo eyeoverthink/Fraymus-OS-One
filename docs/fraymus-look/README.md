@@ -28,3 +28,15 @@ What I saw, and what the look has to solve:
 - **The front.** The name hangs on an indigo board with an amber edge. The tabs are a row of doors under it, and an awning hangs over the work.
 - **Code.** The library is a shelf of paper cards, the editor is a dark board, and the preview stands in an amber frame. What is inside the preview is the user's own page and isn't touched.
 - **Day and night** follow Dark and Light in the studio's own Settings.
+
+## Step 3. The workshops
+
+![CRUD, REPL, Canvas, 8-bit, Production and OPEG: before, by day, by night](pictures/3-workshops-1.jpg)
+
+![HTML and JS, Emoji, Emoji Coder, Dispatch and WASM: before, by day, by night](pictures/3-workshops-2.jpg)
+
+- **Awnings in four colors:** purple, green, blue and red, in turn, so the tab next door never looks the same.
+- **Steps and lists are paper cards,** and the one you're on is amber.
+- **Code, logs and screens stay dark boards by day too,** with cream words, so Light can be read on every tab.
+- **Canvas** lost its own purple and is a board with paper pinned on it.
+- On the left and right sides, parts used to be squeezed when the window was low. Now the side scrolls instead.

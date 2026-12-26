@@ -49,3 +49,41 @@ input[type=range]{accent-color:var(--amber)}input[type=checkbox]{accent-color:va
 .editor{background:var(--board);color:var(--text)}.gutter{background:var(--board-2);border:0;color:var(--soft)}textarea.pad{color:var(--cream)}.frame,.webjs-frame{border:0;border-radius:var(--r-paper);box-shadow:0 0 0 5px var(--board),0 0 0 7px var(--amber),var(--hang)}.stage,.webjs-stage{padding:16px;background:transparent}
 .console{background:var(--board);border:0;.codebar{min-height:44px;padding:5px 8px 0}.ptab{color:var(--soft)}.ptab.on{color:var(--board)}}.logs{background:var(--board);border-radius:var(--r-sign)}
 }}
+
+/* ---- sixteen doors, each with its own awning ---- */
+html:root body #root{
+.studio:has(header.top+.top .seg button:nth-child(4n+2).on){--front:#1f4a4a;--stripe:#5aa39a}
+.studio:has(header.top+.top .seg button:nth-child(4n+3).on){--front:#263a63;--stripe:#6f92c9}
+.studio:has(header.top+.top .seg button:nth-child(4n+4).on){--front:#6b2f33;--stripe:#cf7a62}
+.studio:has(header.top+.top .seg button:nth-child(4n+2).on) header.top .seg,.studio:has(header.top+.top .seg button:nth-child(4n+3).on) header.top .seg,.studio:has(header.top+.top .seg button:nth-child(4n+4).on) header.top .seg{box-shadow:inset 0 0 0 2px var(--stripe)}
+.studio header.top :is(.btn:not(.on),.icon){box-shadow:inset 0 0 0 2px var(--stripe,#a884b4)}
+
+/* ---- every workshop: a side of paper cards, the work in the middle ---- */
+.tool-side{background:var(--sheet);border-color:var(--line);width:290px;padding:12px;gap:9px;&>b,&>.row>b{font:700 21px/1.05 var(--sign)}}
+.tool-main{background:var(--ground)}.tool-main>.codebar{flex:none}.tool-main>.codebar{background:var(--sheet)}.tool-body{padding:14px;gap:12px}
+.fh,.coder .fh,.ls .fh{font:600 16px/1.1 var(--sign);letter-spacing:0;text-transform:none;color:var(--mark)}
+:is(.card,.chip,.dispatch-step,.obs-card,.sheet-rule,.wasm-golden,.wasm-node,.coder-bound,.coder-help){background:var(--sheet-2);color:var(--text);border:0;border-radius:var(--r-paper);box-shadow:var(--hang);font-size:15px;b{font:600 18px/1.15 var(--sign)}}
+:is(button.card,.chip,.obs-card):hover{box-shadow:0 0 0 2px var(--amber),var(--hang)}
+:is(.card,.chip,.obs-card).on{background:var(--amber);color:#17142a;box-shadow:0 3px 0 var(--amber-edge);--soft:#3d2a1c;--dim:#3d2a1c;.muted,code,b,span:not(.wasm-badge,.emoji-badge,.btn){color:inherit!important}}
+.dispatch-step{padding:12px 14px;code{color:var(--mark)}&.done{box-shadow:inset 5px 0 0 var(--good),var(--hang)}&.fail{background:var(--sheet-2);box-shadow:inset 5px 0 0 var(--bad),var(--hang);code{color:var(--bad)}}&.running{box-shadow:inset 5px 0 0 var(--amber),var(--hang)}&.done .dispatch-icon{color:var(--good)}&.fail .dispatch-icon{color:var(--bad)}&.running .dispatch-icon{color:var(--mark)}}
+.emoji-badge,.wasm-badge{font:600 15px/1.2 var(--sign);border:0;border-radius:var(--r-sign);padding:5px 10px 6px;background:var(--sheet-2);color:var(--good);box-shadow:inset 0 0 0 2px var(--good)}.emoji-badge.bad,.wasm-badge.forged{color:var(--bad);background:var(--sheet-2);box-shadow:inset 0 0 0 2px var(--bad)}
+.stage-frame{background:var(--board)}.strip{border-color:var(--line);min-height:52px}
+:is(.emoji-grid,.esel-grid,.ew-grid) button,.coder-key,.esel-btn,.coder-emoji{background:var(--sheet-2);border:0;box-shadow:inset 0 0 0 1px var(--line);border-radius:var(--r-sign);color:var(--text)}
+:is(.emoji-grid,.esel-grid,.ew-grid) button.on,.coder-key:hover,.esel-btn:hover,:is(.emoji-grid,.esel-grid,.ew-grid) button:hover{background:var(--sheet-2);box-shadow:inset 0 0 0 2px var(--amber)}
+.coder-key small,.esel-btn small,.ew-tabs small,.wasm-op small{font-size:13px;color:var(--soft)}.esel-pop{background:var(--sheet);border:0;border-radius:var(--r-panel);box-shadow:0 0 0 2px var(--amber),var(--lift)}
+.emoji-table-wrap{border:0;box-shadow:inset 0 0 0 1px var(--line);border-radius:var(--r-paper);background:var(--sheet-2)}.emoji-table{font-size:13px;th{background:var(--sheet);color:var(--soft)}td.dna{color:var(--info)}}.emoji-proof,.legend-table{font-size:13px}.legend-table tr:hover td{background:var(--sheet-2)}
+.coder-help code,.legend-table code,.sheet-rule code,.coder-bound code,.wasm-op code,.wasm-golden code,.wasm-node code,.dispatch code,.dispatch-step code,.emoji-proof code{font-size:13px}.coder-help code,.legend-table code,.sheet-rule code{color:var(--mark)}
+.wasm-op{background:var(--sheet-2);border:0;box-shadow:inset 0 0 0 1px var(--line);border-radius:var(--r-paper)}.wasm-isa{grid-template-columns:1fr}.wasm-golden.ok span{color:var(--good)}.wasm-golden.bad span{color:var(--bad)}.wasm-err{background:var(--sheet-2);color:var(--bad);border-color:var(--bad);font-size:13px}
+.webjs-head{background:transparent;border-color:var(--line);font:600 15px/1.2 var(--sign);padding:8px 12px}.webjs-code,.coder-edit,.dispatch-steps{border-color:var(--line)}.webjs-pane{background:var(--board);color:var(--text)}.coder-ops{background:var(--sheet);border-color:var(--line)}
+
+/* ---- boards that stay dark by day too: code, logs, screens ---- */
+:is(.coder-src,.coder-code,.sheet-src,.wasm-src,.wasm-out,.wasm-hex,.dispatch-code,.dispatch-log,.dispatch-empty,.emoji-view,.emoji-input,.emoji-out,.coder-glyph,.ew-detail,.webjs-logs){background:var(--board);color:var(--cream);border-color:var(--board-line);border-radius:var(--r-sign);.muted{color:var(--board-soft)}}
+:is(.coder-code,.sheet-src,.wasm-hex,.dispatch-code,.dispatch-log,.emoji-view,.emoji-input,.mail-letter){font-family:var(--mono);font-size:13px}.wasm-hex{color:var(--board-soft)}.wasm-screen{background:#0b0917;border:0;box-shadow:0 0 0 3px var(--board),0 0 0 5px var(--amber);margin:5px;border-radius:var(--r-sign);color:var(--amber)}
+.dispatch-frame{background:#0b0917}.pixel-stage,.pixel-stage canvas{background:#15131c}.pixel-roll{background:var(--board);border:0;button{border:0;box-shadow:inset 0 0 0 2px var(--board-line)}}.pixel-empty{color:var(--board-soft)}.pixel-editbar{background:var(--sheet);border-color:var(--line)}.pixel-status{border:0;box-shadow:var(--hang);border-radius:var(--r-paper)}
+
+/* ---- Canvas: a cork board with paper pinned on it ---- */
+.obs,.obs :is(.tool-side,.codebar){background:var(--sheet)}.obs .tool-main{background:var(--ground)}.cube-drop{background:transparent;border:2px dashed var(--line);border-radius:var(--r-paper)}.cube-drop.on{border-color:var(--amber);background:var(--acc-dim)}
+/* ---- Mail: letters in the box ---- */
+.mail-unread b{color:var(--mark)}.mail-letter{font-size:14px;line-height:1.55}
+}
+html:root body #root .tool-side>*{flex-shrink:0}
