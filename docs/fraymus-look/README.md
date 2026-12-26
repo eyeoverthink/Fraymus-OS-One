@@ -53,3 +53,23 @@ What I saw, and what the look has to solve:
 - **Screw** is a broadcast desk with an amber frame around the screen. What the engine draws inside it is unchanged.
 - **Dialogs** are boards held up in front of the street.
 - **On a phone** the tabs slide in one row, every button is at least 40 px high, and no tab is wider than the phone.
+
+## Step 5. What was checked, and what is still to check
+
+**Checked**
+
+- **Only the look changed.** `main` and this branch ran side by side. On 21 screens (all sixteen tabs, plus Export, Publish, VM, the command list and Settings) the words, links, buttons and boxes are the same, and neither has an error on the page.
+- **Easy to read.** Those 21 screens were looked at by day and by night, on a computer and on a phone: no pale words, nothing under 13 px, nothing wider than the phone, and no button too small for a thumb.
+- **The studio's own test,** `server/opeg.test.mjs`: 4 of 4 pass.
+- **No GitHub checks.** This repo has none, and no pull request was opened.
+
+**Not checked here**
+
+- 8-bit and Production with a real photo, camera or video, Mail with a real mailbox, Seal's voice, and a React preview, because those need services or packages that aren't on this computer. Their empty screens were looked at.
+- The Login page of the branch `fraymus-portal`, which isn't in `main`. It uses the same building blocks, so most of the look will reach it. Both branches change `client/src/main.jsx`, so look at that file when they are joined.
+- A real phone, and the owner's own computers.
+- The pictures in the main README and in `docs/os` still show the earlier look.
+
+**Take it off, or put it back**
+
+Remove the two lines with `./look/` in them from `client/src/main.jsx`. Put them back to have it again.
