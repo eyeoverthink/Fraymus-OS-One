@@ -1,0 +1,51 @@
+/* Fraymus OS One in the look of Fraymus City. It lies over styles.css, which is unchanged and still decides where things go.
+   Take the two look lines out of main.jsx and the earlier look is back. Day and night follow Dark and Light in the studio's own Settings.
+   The studio's color names (--bg, --panel, --acc and so on) point at the city's colors, so a new workspace made the handbook's way wears the look by itself. */
+:root:root:root{--ground:#100d1e;--sheet:#17142a;--sheet-2:#241f3d;--line-2:#3c3560;--ink-text:#fff1d6;--soft:#c9bfd8;--mark:#f2a65a;--good:#a9dc76;--bad:#ffa99a;--info:#8fc1ff;color-scheme:dark}
+:root:root:root[data-theme="light"]{--ground:#f3e7cd;--sheet:#fbf3e0;--sheet-2:#fffaf0;--line-2:#d9c6a4;--ink-text:#2a2340;--soft:#655b7a;--mark:#8e4f1c;--good:#236a4e;--bad:#b8362a;--info:#2a5b9e;--hang:0 4px 12px #2a234026;color-scheme:light}
+
+/* the same names again on every board, or day's paper leaks into it: the frame of the building, code, logs, screens */
+html:root body #root :is(header.top,header.top+.top,.foot,.editor,.console,.logs,.webjs-pane,.webjs-logs,.coder-src,.coder-code,.coder-glyph,.emoji-out,.emoji-view,.ew-detail,.sheet-src,.wasm-out,.wasm-src,.wasm-hex,.wasm-screen,.dispatch-code,.dispatch-log,.dispatch-empty,.ls-stage,.ls-avatar,.ls-thumb,.ls-bench textarea,.ls-bench pre,.ls-log,.pixel-stage,.pixel-roll,.emoji-input){
+--ground:#100d1e;--sheet:#17142a;--sheet-2:#241f3d;--line-2:#3c3560;--ink-text:#fff1d6;--soft:#c9bfd8;--mark:#f2a65a;--good:#a9dc76;--bad:#ffa99a;--info:#8fc1ff;color-scheme:dark}
+:root:root:root,html:root body #root :is(header.top,header.top+.top,.foot,.editor,.console,.logs,.webjs-pane,.webjs-logs,.coder-src,.coder-code,.coder-glyph,.emoji-out,.emoji-view,.ew-detail,.sheet-src,.wasm-out,.wasm-src,.wasm-hex,.wasm-screen,.dispatch-code,.dispatch-log,.dispatch-empty,.ls-stage,.ls-avatar,.ls-thumb,.ls-bench textarea,.ls-bench pre,.ls-log,.pixel-stage,.pixel-roll,.emoji-input){
+--bg:var(--ground);--panel:var(--sheet);--panel2:var(--sheet);--panel3:var(--sheet-2);--line:var(--line-2);--line2:var(--line-2);--acc:var(--mark);--acc-dim:color-mix(in srgb,var(--amber) 16%,transparent);--pink:var(--bad);--text:var(--ink-text);--dim:var(--soft);--dim2:var(--soft);--serif:var(--sign)}
+html:root body #root :is(.console,.logs,.webjs-logs,.coder-src,.coder-code,.sheet-src,.wasm-out,.dispatch-log,.dispatch-empty,.emoji-view,.ls-log){color:var(--text)}
+
+html:root body{background:var(--ground);color:var(--text);font:500 15px/1.4 var(--text-font);.phi{display:none}
+#root{:focus-visible{outline:3px solid var(--amber);outline-offset:1px}
+/* ---- the front of the building: name board, tools, and a row of doors ---- */
+header.top{background:linear-gradient(#7a5a86 0 5px,var(--front,#523a5e) 5px);border:0;padding:13px 16px 9px;gap:9px;color:var(--text)}
+header.top+.top{position:relative;z-index:5;background:var(--front,#523a5e);border:0;padding:0 16px 7px!important;gap:12px;&::after{content:"";position:absolute;left:0;right:0;top:100%;height:14px;background:repeating-linear-gradient(90deg,var(--stripe,#a884b4) 0 20px,#f7ecd9 20px 40px);-webkit-mask:radial-gradient(circle at 10px 4px,#000 9.4px,#0000 10px) 0 0/20px 14px;mask:radial-gradient(circle at 10px 4px,#000 9.4px,#0000 10px) 0 0/20px 14px;filter:drop-shadow(0 3px 3px #0005);pointer-events:none}
+ &>.muted{color:#ece2f0;font-size:15px}
+ .seg{border:0;border-radius:0;gap:2px;overflow-x:auto;scrollbar-width:none;max-width:100%}
+ .seg button{font:600 18px/1 var(--sign);color:var(--cream);padding:9px 11px 10px;border-radius:4px;white-space:nowrap}
+ .seg button:hover{background:#0003}.seg button.on{background:var(--amber);color:var(--board)}}
+header.top+.top~*{margin-top:0}.studio>:is(.workspace,.tool){padding-top:14px}.studio>.note{margin-top:22px!important}
+.brand{background:var(--board);color:var(--cream);padding:5px 13px 6px 10px;border-radius:var(--r-sign);box-shadow:0 0 0 2px var(--amber),0 0 0 5px var(--board),0 6px 14px #0006;margin:0 8px 0 5px;text-decoration:none!important;
+ .mark{color:var(--amber);text-shadow:none;font-size:22px}b{font:700 21px/1 var(--sign);letter-spacing:0}b span{color:var(--amber)}small{color:var(--board-soft);font:500 14px/1.15 var(--sign)}}
+.foot{background:var(--board);border:0;border-top:2px solid var(--amber);font-size:14px;padding:6px 16px;a{color:var(--amber)}}
+
+/* ---- buttons, switches, boxes to type in ---- */
+.btn,.icon{appearance:none;background:transparent;color:var(--text);border:0;border-radius:var(--r-button);box-shadow:inset 0 0 0 2px var(--line);font:600 16px/1.1 var(--sign);padding:9px 12px 10px}
+.btn:hover,.icon:hover{box-shadow:inset 0 0 0 2px var(--acc)}.icon{width:auto;min-width:36px;height:36px;padding:0 9px}
+.btn.on{background:var(--amber);color:var(--board);box-shadow:0 3px 0 var(--amber-edge)}.btn.on:hover{background:var(--amber-lit)}.btn.on:active{transform:translateY(2px);box-shadow:0 1px 0 var(--amber-edge)}
+.btn.danger{color:var(--bad)}.btn:disabled{opacity:1;background:#57506f;color:#c9bfd8;box-shadow:none}
+.btn.on .dot.on{background:var(--board);box-shadow:none}.dot{background:var(--soft)}.dot.on{background:var(--good);box-shadow:none}
+.seg{border:0;box-shadow:inset 0 0 0 2px var(--line);border-radius:var(--r-button);padding:2px;button{font:600 16px/1 var(--sign);color:var(--soft);padding:8px 11px 9px;border-radius:3px}button.on{background:var(--amber);color:var(--board)}}
+header.top{.btn,.icon,.seg{box-shadow:inset 0 0 0 2px #a884b4}.btn.on{box-shadow:0 3px 0 var(--amber-edge)}.seg button{color:#ece2f0}.seg button.on{color:var(--board)}}
+:is(input:not([type=range],[type=checkbox],[type=color],[type=file],.coder-emoji),select,textarea:not(.pad,.coder-src,.sheet-src,.dispatch-code,.emoji-input)){background:#fffaf0;color:#2a2340;border:1px solid #cdb88f;border-radius:var(--r-sign);font:500 15px/1.35 var(--text-font);padding:8px 10px;color-scheme:light;&::placeholder{color:#6d6382;opacity:1}}
+input[type=range]{accent-color:var(--amber)}input[type=checkbox]{accent-color:var(--amber);width:18px;height:18px}
+.muted,.lib-item span{font-size:14px;color:var(--soft)}.field{font-size:14px;color:var(--soft)}
+.clog,.logs,.console input,textarea.pad,.gutter{font-family:var(--mono)}.clog.error,.chip-err{color:var(--bad)}.clog.warn{color:var(--mark)}.clog.ok{color:var(--good)}.clog.info{color:var(--info)}.clog,.logs{font-size:13px}
+.note{background:var(--sheet);color:var(--text);border:0;border-left:5px solid var(--amber);border-radius:var(--r-paper);box-shadow:var(--hang);font-size:15px}.note.blue{border-left-color:var(--blue);background:var(--sheet);color:var(--text)}
+.kbd{background:var(--cream);color:var(--board);border:0;box-shadow:0 2px 0 #b9a67f;border-radius:3px;font:600 15px var(--sign);padding:1px 7px}
+
+/* ---- Code: a shelf of parts, a dark board to write on, and the page in the window ---- */
+.library,.code{background:var(--sheet);border-color:var(--line)}.preview{background:var(--ground)}.libhead,.codebar,.previewbar{background:transparent;border-color:var(--line);min-height:52px;b{font:700 21px/1 var(--sign)}}
+.codebar{flex-wrap:wrap}.tabs{flex-wrap:wrap;gap:3px;padding:0 8px}.ltab{font:600 15px/1 var(--sign);text-transform:capitalize;letter-spacing:0;padding:8px 9px 9px;border:0;border-radius:4px}.ltab.on{background:var(--amber);color:var(--board)}
+.ptab{font:600 17px/1 var(--sign);border:0;border-radius:4px 4px 0 0;padding:9px 13px 10px}.ptab.on{background:var(--amber);color:var(--board)}.ptabs{align-self:end}
+.lib-item{background:var(--sheet-2);border:0;border-radius:var(--r-paper);box-shadow:var(--hang);padding:10px 12px 11px;b{font:600 18px/1.1 var(--sign);margin-bottom:3px}&:hover{box-shadow:0 0 0 2px var(--amber),var(--hang)}}
+.tree{background:transparent;button{font-size:14px;color:var(--soft)}button.on{background:var(--amber);color:var(--board)}}
+.editor{background:var(--board);color:var(--text)}.gutter{background:var(--board-2);border:0;color:var(--soft)}textarea.pad{color:var(--cream)}.frame,.webjs-frame{border:0;border-radius:var(--r-paper);box-shadow:0 0 0 5px var(--board),0 0 0 7px var(--amber),var(--hang)}.stage,.webjs-stage{padding:16px;background:transparent}
+.console{background:var(--board);border:0;.codebar{min-height:44px;padding:5px 8px 0}.ptab{color:var(--soft)}.ptab.on{color:var(--board)}}.logs{background:var(--board);border-radius:var(--r-sign)}
+}}

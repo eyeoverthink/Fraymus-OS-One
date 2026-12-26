@@ -18,3 +18,13 @@ What I saw, and what the look has to solve:
 - **Small words.** Most helper text is 10 or 11 px, and some is 9. The city keeps to 13 px or more.
 - **Light doesn't reach every tab.** With Light picked, the code boards, Canvas and Screw stay dark while their words turn dark too, so they can't be read. On the Brain, 151 labels are too pale.
 - **Sixteen tabs look alike.** Only the green mark on the tab says where you are.
+
+## Step 2. The front of the building, and the Code tab
+
+![Code: before, by day, by night](pictures/2-code.jpg)
+
+- **The kit.** `client/src/look/fraymus.css` and `client/src/look/fonts/` hold the colors and letters that all Fraymus projects share. `client/src/look/os-look.css` is what is special to this studio. Two lines in `client/src/main.jsx` load them.
+- **The color names point at the city's colors.** `--acc`, `--panel`, `--line` and the others keep working, so a new workspace made the handbook's way wears the look by itself.
+- **The front.** The name hangs on an indigo board with an amber edge. The tabs are a row of doors under it, and an awning hangs over the work.
+- **Code.** The library is a shelf of paper cards, the editor is a dark board, and the preview stands in an amber frame. What is inside the preview is the user's own page and isn't touched.
+- **Day and night** follow Dark and Light in the studio's own Settings.
