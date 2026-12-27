@@ -7,6 +7,7 @@ import cors from "cors";
 import archiver from "archiver";
 import mongoose from "mongoose";
 import { runOpeg } from "../client/src/tools/opeg.js";
+import { door } from "./door.js";
 import { createGmail } from "./gmailBox.js";
 import { createStore } from "./mailbox.js";
 import {
@@ -33,6 +34,7 @@ import {
 ensureDirs();
 const app = express();
 app.disable("x-powered-by");
+app.use(door);
 app.use(cors({ origin: true }));
 app.use(express.json({ limit: "12mb" }));
 

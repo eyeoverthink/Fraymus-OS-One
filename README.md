@@ -93,7 +93,7 @@ npm run dev
 | Health | [http://127.0.0.1:4177/api/health](http://127.0.0.1:4177/api/health) |
 | Dispatch hub | [http://127.0.0.1:8787](http://127.0.0.1:8787) when [`scripts/email-watcher/hub.mjs`](scripts/email-watcher/hub.mjs) is running |
 
-Vite proxies `/api`, `/live`, `/published`, and `/vendor` to the API. Both processes bind to `127.0.0.1`. `npm run dev` does not use `node --watch`. After you edit `server/`, restart the API. If port 4177 is already taken, stop the old server and run `npm run dev` again.
+Vite proxies `/api`, `/live`, `/published`, and `/vendor` to the API. Both processes bind to `127.0.0.1`. The API answers only pages from this computer: a request from another website gets a 403. `npm run dev` does not use `node --watch`. After you edit `server/`, restart the API. If port 4177 is already taken, stop the old server and run `npm run dev` again.
 
 `http://127.0.0.1:4177` serves `client/dist`. Source edits show up there after `npm run build`. The Vite port shows them immediately.
 
@@ -403,6 +403,8 @@ config/system_protocol.yaml
 modelfiles/fraynix_core.yaml
 server/index.js         API, live sessions, pixel convert, brain routes, OPEG
 server/opeg.test.mjs
+server/door.js          Answers only pages and tools on this computer
+server/door.test.mjs    node --test server/door.test.mjs
 docs/showcase/          Earlier pictures in this README
 docs/os/                Screenshots from the OS One run
 docs/tabs/              One manual per tab
